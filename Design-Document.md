@@ -23,7 +23,7 @@ UITextView, UITableView, UITableViewCells
 
 ​
 ## Other
-Timer, CoreDataHelper
+Timer, CoreDataHelper, Speech to Text API (feature).
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
